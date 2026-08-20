@@ -57,7 +57,7 @@ export function HeroSearch() {
             name="name"
             type="text"
             required
-            placeholder="Jane Smith"
+            placeholder="Name"
             className="w-full border-b border-border bg-transparent pb-3 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground"
           />
         </label>
